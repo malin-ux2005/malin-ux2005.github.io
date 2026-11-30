@@ -1,16 +1,26 @@
 {
   "source": "The Guardian Fashion",
-  "updatedAt": "2026-11-26T21:37:34.485Z",
+  "updatedAt": "2026-11-30T15:59:02.950Z",
   "items": [
+    {
+      "title": "Bargain hunting at 4.30am and hiding post from my family: am I addicted to Vinted?",
+      "link": "https://www.theguardian.com/money/2026/nov/29/vinted-shopping-am-i-addicted",
+      "publishedAt": "Sun, 29 Nov 2026 06:00:03 GMT"
+    },
+    {
+      "title": "Cold comfort: what to wear with a cardigan",
+      "link": "https://www.theguardian.com/fashion/gallery/2026/nov/30/what-to-wear-with-a-cardigan",
+      "publishedAt": "Mon, 30 Nov 2026 10:15:56 GMT"
+    },
+    {
+      "title": "Veruschka obituary",
+      "link": "https://www.theguardian.com/fashion/2026/nov/27/veruschka-obituary",
+      "publishedAt": "Fri, 27 Nov 2026 17:43:46 GMT"
+    },
     {
       "title": "‘Not really the thing to take a victory lap in’: the meaning of Jensen Huang’s new jacket",
       "link": "https://www.theguardian.com/fashion/2026/nov/26/soft-power-what-jensen-huangs-switch-from-leather-to-cotton-says-about-his-new-image",
       "publishedAt": "Thu, 26 Nov 2026 17:30:40 GMT"
-    },
-    {
-      "title": "Veruschka, one of the world’s first supermodels – a life in pictures",
-      "link": "https://www.theguardian.com/fashion/gallery/2026/nov/26/veruschka-death-worlds-first-supermodel-a-life-in-pictures",
-      "publishedAt": "Thu, 26 Nov 2026 04:29:46 GMT"
     },
     {
       "title": "They’re bringing sexy back – but this time it’s classy | Jess Cartner-Morley",
@@ -28,9 +38,9 @@
       "publishedAt": "Sun, 22 Nov 2026 06:00:19 GMT"
     },
     {
-      "title": "A textural moment: why the fashion world is falling in love with opera coats",
-      "link": "https://www.theguardian.com/fashion/2026/nov/20/fashion-world-singing-opera-coats-trend",
-      "publishedAt": "Fri, 20 Nov 2026 17:16:48 GMT"
+      "title": "‘Minimal look, maximal politics’: why the black T-shirt signals modern power",
+      "link": "https://www.theguardian.com/fashion/2026/nov/06/minimal-look-maximal-politics-how-the-black-t-shirt-became-a-political-weapon",
+      "publishedAt": "Sat, 07 Nov 2026 09:51:10 GMT"
     },
     {
       "title": "Brioche armchairs, butter sculptures and edible chandeliers: meet the new food artists",
@@ -41,16 +51,6 @@
       "title": "Branding it like Beckham: how Jude Bellingham is future-proofing his fame",
       "link": "https://www.theguardian.com/football/2026/nov/13/jude-bellingham-branding-it-like-beckham",
       "publishedAt": "Fri, 13 Nov 2026 16:03:19 GMT"
-    },
-    {
-      "title": "From the overblown to the ordinary? Met Gala 2027 to celebrate ‘poetics of everyday’",
-      "link": "https://www.theguardian.com/fashion/2026/nov/08/met-gala-2027-theme-poetics-everyday",
-      "publishedAt": "Sun, 08 Nov 2026 08:00:36 GMT"
-    },
-    {
-      "title": "M&S takes on John Lewis in Christmas ad battle with topless ‘shredded Santa’",
-      "link": "https://www.theguardian.com/lifeandstyle/2026/nov/06/marks-and-spencer-john-lewis-christmas-ad-battle-james-norton-lucy-punch-topless-santa",
-      "publishedAt": "Fri, 06 Nov 2026 07:00:47 GMT"
     }
   ]
 }
