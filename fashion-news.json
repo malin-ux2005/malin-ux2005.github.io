@@ -1,7 +1,12 @@
 {
   "source": "The Guardian Fashion",
-  "updatedAt": "2026-12-03T02:54:37.491Z",
+  "updatedAt": "2026-12-04T03:45:25.677Z",
   "items": [
+    {
+      "title": "Paul Smith announces plans to leave his entire estate to charitable foundation",
+      "link": "https://www.theguardian.com/fashion/2026/dec/03/paul-smith-leave-entire-estate-charitable-foundation",
+      "publishedAt": "Thu, 03 Dec 2026 11:56:21 GMT"
+    },
     {
       "title": "Chanel’s love letter to Italy delivers colour, movement – and joy",
       "link": "https://www.theguardian.com/fashion/2026/dec/02/chanels-love-letter-to-italy-delivers-colour-movement-and-joy",
@@ -31,11 +36,6 @@
       "title": "Bargain hunting at 4.30am and hiding post from my family: am I addicted to Vinted?",
       "link": "https://www.theguardian.com/money/2026/nov/29/vinted-shopping-am-i-addicted",
       "publishedAt": "Sun, 29 Nov 2026 06:00:03 GMT"
-    },
-    {
-      "title": "Cold comfort: what to wear with a cardigan",
-      "link": "https://www.theguardian.com/fashion/gallery/2026/nov/30/what-to-wear-with-a-cardigan",
-      "publishedAt": "Mon, 30 Nov 2026 10:15:56 GMT"
     },
     {
       "title": "‘Minimal look, maximal politics’: why the black T-shirt signals modern power",
