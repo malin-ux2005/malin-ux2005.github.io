@@ -1,7 +1,12 @@
 {
   "source": "The Guardian Fashion",
-  "updatedAt": "2026-12-08T16:18:21.125Z",
+  "updatedAt": "2026-12-10T05:04:21.864Z",
   "items": [
+    {
+      "title": "Jess Cartner-Morley on fashion: necklaces are back – and things are getting messy",
+      "link": "https://www.theguardian.com/fashion/2026/dec/09/jess-cartner-morley-on-fashion-necklaces-are-back-and-things-are-getting-messy",
+      "publishedAt": "Wed, 09 Dec 2026 14:00:41 GMT"
+    },
     {
       "title": "‘Bursting with pride’: Dublin buzzes for Jonathan Anderson’s Dior show",
       "link": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase",
@@ -33,9 +38,9 @@
       "publishedAt": "Fri, 04 Dec 2026 06:00:36 GMT"
     },
     {
-      "title": "Chanel’s love letter to Italy delivers colour, movement – and joy",
-      "link": "https://www.theguardian.com/fashion/2026/dec/02/chanels-love-letter-to-italy-delivers-colour-movement-and-joy",
-      "publishedAt": "Wed, 02 Dec 2026 19:10:08 GMT"
+      "title": "Children of the revolution: how the north of England is defining modern men’s fashion",
+      "link": "https://www.theguardian.com/fashion/2026/nov/24/children-of-the-revolution-how-the-north-of-england-is-defining-modern-mens-fashion",
+      "publishedAt": "Tue, 24 Nov 2026 07:00:10 GMT"
     },
     {
       "title": "Dress for the dancefloor – and go big on jewellery: 51 ways to look fabulous this party season",
@@ -46,11 +51,6 @@
       "title": "‘Zendaya knows I can be a little unhinged’: super-stylist Law Roach on fame, burnout and his best red-carpet moments",
       "link": "https://www.theguardian.com/fashion/2026/dec/02/zendaya-unhinged-stylist-law-roach-fame-burnout-red-carpet",
       "publishedAt": "Wed, 02 Dec 2026 10:00:28 GMT"
-    },
-    {
-      "title": "‘Not really the thing to take a victory lap in’: the meaning of Jensen Huang’s new jacket",
-      "link": "https://www.theguardian.com/fashion/2026/nov/26/soft-power-what-jensen-huangs-switch-from-leather-to-cotton-says-about-his-new-image",
-      "publishedAt": "Thu, 26 Nov 2026 17:30:40 GMT"
     }
   ]
 }
