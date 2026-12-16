@@ -1,7 +1,12 @@
 {
   "source": "The Guardian Fashion",
-  "updatedAt": "2026-12-16T03:39:54.355Z",
+  "updatedAt": "2026-12-16T14:51:42.100Z",
   "items": [
+    {
+      "title": "Jess Cartner-Morley on fashion: how to nail the day-to-night party dressing",
+      "link": "https://www.theguardian.com/fashion/2026/dec/16/jess-cartner-morley-fashion-party-season-outfit",
+      "publishedAt": "Wed, 16 Dec 2026 14:00:41 GMT"
+    },
     {
       "title": "‘Equal parts comfort and cool’: how jeans returned to the fashion limelight",
       "link": "https://www.theguardian.com/fashion/2026/dec/13/how-jeans-returned-to-fashion-limelight",
@@ -33,11 +38,6 @@
       "publishedAt": "Sat, 05 Dec 2026 10:00:24 GMT"
     },
     {
-      "title": "Fashion awards 2026 – in pictures",
-      "link": "https://www.theguardian.com/fashion/gallery/2026/dec/01/fashion-awards-2026-in-pictures",
-      "publishedAt": "Tue, 01 Dec 2026 17:06:28 GMT"
-    },
-    {
       "title": "Jackie Kennedy’s pink suit may have been real Chanel after all, letters reveal",
       "link": "https://www.theguardian.com/us-news/2026/dec/04/jackie-kennedy-pink-suit-chanel-letters-auction",
       "publishedAt": "Fri, 04 Dec 2026 16:44:48 GMT"
@@ -48,9 +48,9 @@
       "publishedAt": "Fri, 04 Dec 2026 15:34:59 GMT"
     },
     {
-      "title": "Dress for the dancefloor – and go big on jewellery: 51 ways to look fabulous this party season",
-      "link": "https://www.theguardian.com/thefilter/2026/nov/22/best-christmas-party-outfit-ideas",
-      "publishedAt": "Sun, 22 Nov 2026 06:00:19 GMT"
+      "title": "‘Bursting with pride’: Dublin buzzes for Jonathan Anderson’s Dior show",
+      "link": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase",
+      "publishedAt": "Fri, 04 Dec 2026 19:14:04 GMT"
     }
   ]
 }
